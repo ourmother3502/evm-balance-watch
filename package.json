@@ -1,0 +1,17 @@
+{
+  "name": "evm-balance-watch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Polling balance watcher for EVM-style addresses over JSON-RPC.",
+  "author": "Piotr Vesely",
+  "license": "MIT",
+  "scripts": {
+    "wwatch": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/watch.test.ts",
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/rpc.ts && node --experimental-strip-types --check src/watch.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
